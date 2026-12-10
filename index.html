@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>English Urdu Translator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Translate<span>AI</span></h1>
+        <p>Simple, smart and accurate translation</p>
+    </header>
+
+    <main class="translator">
+
+      <div class="language-bar">
+    <span id="sourceLang">English</span>
+    <button id="swapBtn" title="Swap languages">⇄</button>
+    <span id="targetLang">Urdu</span>
+</div>
+
+        <div class="translation-box">
+
+            <div class="text-area">
+                <textarea id="inputText"
+                    placeholder="Enter text to translate..."></textarea>
+                <button id="clearBtn">Clear</button>
+            </div>
+
+            <div class="text-area">
+                <textarea id="outputText"
+                    placeholder="Translation will appear here..."
+                    readonly></textarea>
+                <button id="copyBtn">Copy</button>
+            </div>
+
+        </div>
+
+        <button id="translateBtn" class="translate-btn">
+            Translate Now
+        </button>
+
+        <p id="status"></p>
+
+    </main>
+
+    <footer>
+        <p>Powered by AI | English ↔ Urdu Translator</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
