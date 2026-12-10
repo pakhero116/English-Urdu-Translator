@@ -12,7 +12,7 @@ const sourceLang = document.getElementById("sourceLang");
 const targetLang = document.getElementById("targetLang");
 
 // Use your n8n TEST webhook URL for now
-const WEBHOOK_URL = "https://abworkflow11.app.n8n.cloud/webhook/english-urdu-translator";
+const WEBHOOK_URL = "https://translateai-proxy.pakhero116.workers.dev/";
 
 let sourceLanguage = "English";
 let targetLanguage = "Urdu";
