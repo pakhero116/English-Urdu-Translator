@@ -31,4 +31,4 @@ This project was developed as a practical learning project to explore web develo
 Software Engineering Student | AI Automation Enthusiast
 ## Website Preview
 
-![TranslateAI Website](screenshots/translator-homepage.png)
+![TranslateAI Website](translator-homepage.png)
