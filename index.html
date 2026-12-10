@@ -1,10 +1,14 @@
-
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>English Urdu Translator</title>
+
+    <meta name="description" content="Translate English to Urdu and Urdu to English with TranslateAI. A simple AI-powered translation tool for everyday use.">
+
+    <title>TranslateAI - English to Urdu Translator</title>
+
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -14,47 +18,147 @@
         <p>Simple, smart and accurate translation</p>
     </header>
 
-    <main class="translator">
+    <main>
 
-      <div class="language-bar">
-    <span id="sourceLang">English</span>
-    <button id="swapBtn" title="Swap languages">⇄</button>
-    <span id="targetLang">Urdu</span>
-</div>
+        <section class="translator">
 
-        <div class="translation-box">
-
-            <div class="text-area">
-                <textarea id="inputText"
-                    placeholder="Enter text to translate..."></textarea>
-                <button id="clearBtn">Clear</button>
+            <div class="language-bar">
+                <span id="sourceLang">English</span>
+                <button id="swapBtn" title="Swap languages">⇄</button>
+                <span id="targetLang">Urdu</span>
             </div>
 
-            <div class="text-area">
-                <textarea id="outputText"
-                    placeholder="Translation will appear here..."
-                    readonly></textarea>
-                <button id="copyBtn">Copy</button>
+            <div class="translation-box">
+
+                <div class="text-area">
+                    <textarea id="inputText"
+                        placeholder="Enter text to translate..."></textarea>
+                    <button id="clearBtn">Clear</button>
+                </div>
+
+                <div class="text-area">
+                    <textarea id="outputText"
+                        placeholder="Translation will appear here..."
+                        readonly></textarea>
+                    <button id="copyBtn">Copy</button>
+                </div>
+
             </div>
 
-        </div>
+            <button id="translateBtn" class="translate-btn">
+                Translate Now
+            </button>
 
-        <button id="translateBtn" class="translate-btn">
-            Translate Now
-        </button>
+            <p id="status"></p>
 
-        <p id="status"></p>
+        </section>
+
+        <section class="info-section">
+            <h2>About TranslateAI</h2>
+            <p>
+                TranslateAI is an AI-powered English and Urdu translation tool
+                designed to help users understand and translate everyday text.
+                It provides a simple interface for translating between English
+                and Urdu.
+            </p>
+        </section>
+
+        <section class="info-section">
+            <h2>How to Use TranslateAI</h2>
+            <ol>
+                <li>Enter your English or Urdu text in the input box.</li>
+                <li>Select the translation direction using the swap button.</li>
+                <li>Click the Translate Now button.</li>
+                <li>Read your translated text in the output box.</li>
+                <li>Click Copy to copy the translation.</li>
+            </ol>
+        </section>
+
+        <section class="info-section">
+            <h2>Key Features</h2>
+            <ul>
+                <li>English to Urdu translation.</li>
+                <li>Urdu to English translation.</li>
+                <li>Simple and user-friendly interface.</li>
+                <li>Copy translated text easily.</li>
+                <li>Swap languages with one click.</li>
+                <li>AI-powered translation.</li>
+            </ul>
+        </section>
+
+        <section class="info-section">
+            <h2>Translation Examples</h2>
+
+            <div class="example">
+                <h3>English to Urdu</h3>
+                <p><strong>English:</strong> How are you?</p>
+                <p><strong>Urdu:</strong> آپ کیسے ہیں؟</p>
+            </div>
+
+            <div class="example">
+                <h3>Urdu to English</h3>
+                <p><strong>Urdu:</strong> میرا نام علی ہے۔</p>
+                <p><strong>English:</strong> My name is Ali.</p>
+            </div>
+        </section>
+
+        <section class="info-section">
+            <h2>Frequently Asked Questions</h2>
+
+            <div class="faq">
+                <h3>1. What is TranslateAI?</h3>
+                <p>
+                    TranslateAI is an online tool that helps translate text
+                    between English and Urdu using AI.
+                </p>
+            </div>
+
+            <div class="faq">
+                <h3>2. Is TranslateAI easy to use?</h3>
+                <p>
+                    Yes. Enter your text, choose the translation direction,
+                    and click Translate Now.
+                </p>
+            </div>
+
+            <div class="faq">
+                <h3>3. Can I copy the translated text?</h3>
+                <p>
+                    Yes. Use the Copy button below the translation box.
+                </p>
+            </div>
+
+            <div class="faq">
+                <h3>4. Are translations always perfect?</h3>
+                <p>
+                    AI translations may sometimes contain mistakes.
+                    Review important translations before relying on them.
+                </p>
+            </div>
+        </section>
+
+        <section class="info-section">
+            <h2>Important Note</h2>
+            <p>
+                TranslateAI is intended for general translation purposes.
+                AI-generated translations may not always be completely
+                accurate, especially for complex or context-sensitive text.
+            </p>
+        </section>
 
     </main>
 
-<footer>
-    <p>Powered by AI | English ↔ Urdu Translator</p>
+    <footer>
+        <p>Powered by AI | English ↔ Urdu Translator</p>
 
-    <a href="about.html">About Us</a> |
-    <a href="contact.html">Contact Us</a> |
-    <a href="privacy.html">Privacy Policy</a> |
-    <a href="terms.html">Terms & Conditions</a>
-</footer>
+        <a href="about.html">About Us</a> |
+        <a href="contact.html">Contact Us</a> |
+        <a href="privacy.html">Privacy Policy</a> |
+        <a href="terms.html">Terms & Conditions</a>
+    </footer>
+
     <script src="script.js"></script>
+
 </body>
 </html>
+```
