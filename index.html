@@ -3,29 +3,64 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="google-site-verification" content="AA-4tLpS2e9sCQ5w6cc78S0xRhTyxLPsQGx6zmoKwLY" />
-    <meta name="description" content="Translate English to Urdu and Urdu to English online with TranslateAI. Explore everyday translations, useful phrases, English sentences and grammar learning resources.">
 
-    <meta name="keywords" content="English to Urdu translator, Urdu to English translator, online translator, English Urdu translation, learn English, Urdu meanings">
+    <!-- Google Search Console Verification -->
+    <meta name="google-site-verification" content="AA-4tLpS2e9sCQ5w6cc78S0xRhTyxLPsQGx6zmoKwLY">
+
+    <!-- SEO Meta Tags -->
+    <title>English to Urdu Translator | Free Online TranslateAI</title>
+
+    <meta name="description" content="Translate English to Urdu and Urdu to English with TranslateAI. Use our free online AI translator and explore everyday phrases, English sentences and grammar learning resources.">
+
+    <meta name="keywords" content="English to Urdu translator, Urdu to English translator, online English Urdu translation, Urdu translation, English learning, Urdu meanings, English grammar">
 
     <meta name="author" content="TranslateAI">
+    <meta name="robots" content="index, follow">
 
-    <title>TranslateAI - Free English to Urdu and Urdu to English Translator</title>
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://pakhero116.github.io/English-Urdu-Translator/">
 
+    <!-- Open Graph / Social Sharing -->
+    <meta property="og:title" content="English to Urdu Translator | TranslateAI">
+    <meta property="og:description" content="Translate English and Urdu online with TranslateAI. Explore translation examples, everyday phrases and English grammar resources.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://pakhero116.github.io/English-Urdu-Translator/">
+    <meta property="og:site_name" content="TranslateAI">
+
+    <!-- Theme -->
+    <meta name="theme-color" content="#5b5ce2">
+
+    <!-- Website Stylesheet -->
     <link rel="stylesheet" href="style.css">
+
+    <!-- Structured Data for Search Engines -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "TranslateAI",
+        "url": "https://pakhero116.github.io/English-Urdu-Translator/",
+        "description": "A free online AI-powered English to Urdu and Urdu to English translation tool.",
+        "applicationCategory": "EducationalApplication",
+        "operatingSystem": "Any",
+        "inLanguage": ["en", "ur"],
+        "browserRequirements": "Requires JavaScript"
+    }
+    </script>
+
 </head>
 
 <body>
 
     <header>
         <h1>Translate<span>AI</span></h1>
-        <p>Simple, smart and accurate translation</p>
+        <p>Free English to Urdu and Urdu to English Translator</p>
     </header>
 
     <main>
 
         <!-- Translator Section -->
-        <section class="translator">
+        <section class="translator" aria-label="English and Urdu translator">
 
             <div class="language-bar">
                 <span id="sourceLang">English</span>
@@ -43,10 +78,10 @@
                     <textarea
                         id="inputText"
                         placeholder="Enter text to translate..."
-                        aria-label="Enter text to translate"
+                        aria-label="Enter English or Urdu text to translate"
                     ></textarea>
 
-                    <button id="clearBtn">Clear</button>
+                    <button id="clearBtn" type="button">Clear</button>
                 </div>
 
                 <div class="text-area">
@@ -57,12 +92,12 @@
                         readonly
                     ></textarea>
 
-                    <button id="copyBtn">Copy</button>
+                    <button id="copyBtn" type="button">Copy</button>
                 </div>
 
             </div>
 
-            <button id="translateBtn" class="translate-btn">
+            <button id="translateBtn" class="translate-btn" type="button">
                 Translate Now
             </button>
 
