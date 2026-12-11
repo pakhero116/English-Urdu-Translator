@@ -285,3 +285,13 @@ footer a:hover {
 .learning-card a:hover {
     text-decoration: underline;
 }
+.learning-card a {
+    color: #4f46e5;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.learning-card a:hover {
+    color: #3730a3;
+    text-decoration: underline;
+}
