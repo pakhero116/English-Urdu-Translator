@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pakhero116.github.io/English-Urdu-Translator/sitemap.xml
