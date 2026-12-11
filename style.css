@@ -1,4 +1,4 @@
-```css
+
 * {
     margin: 0;
     padding: 0;
@@ -265,4 +265,23 @@ footer a:hover {
         line-height: 2;
     }
 }
-```
+.learning-card {
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.learning-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.learning-card a {
+    display: inline-block;
+    margin-top: 8px;
+    color: #4f46e5;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.learning-card a:hover {
+    text-decoration: underline;
+}
